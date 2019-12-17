@@ -39,3 +39,5 @@ Supported Hardware
 
 ### Example Imagery
 ![](https://bluemarble.ch/wordpress/wp-content/uploads/2018/07/IMG_20180406_131338.jpg)
+![](https://bluemarble.ch/wordpress/wp-content/uploads/2017/12/IMG_0002-300x225.jpg)
+![](https://bluemarble.ch/wordpress/wp-content/uploads/2017/12/IMG_20171209_130619-300x225.jpg)
