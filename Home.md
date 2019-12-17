@@ -24,6 +24,8 @@ Supported X-Plane Features:
 * all datarefs
 * all commands
 * all native X-Plane data types
+* TCP/IP-based dataref I/O btw X-Plane and clients
+* Only subscribed and changed datarefs are sent (low network overhead)
 * UDP-driven WXR data to the navigation display of xpopengc
 * Automatic re-connect after X-Plane restart or client restart
 
