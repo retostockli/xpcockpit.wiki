@@ -3,7 +3,7 @@
 
 ### Overview
 
-XPCockpits enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware is most OpenCockpits cards and Leo Bodnar's BU0836 card. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320.
+XPCockpit enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware is most OpenCockpits cards and Leo Bodnar's BU0836 card. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320.
 
 ### The project consists of four components
 1. xpserver: the plugin to X-Plane which handles dataref/command I/O via TCP/IP
@@ -20,5 +20,19 @@ XPCockpits enables you to connect custom hardware to X-Plane by use of a C libra
 ### Schematic
 
 ### Status
+Supported X-Plane Features:
+* all datarefs
+* all commands
+* all native X-Plane data types
+* UDP-driven WXR data to the navigation display of xpopengc
+* Automatic re-connect after X-Plane restart or client restart
+
+Supported Hardware
+* OpenCockpits USB Expansion Card with up to 4 master cards
+* OpenCockpits USB Keys
+* OpenCockpits USB Servos
+* OpenCockpits USB DCMotors Plus
+* OpenCockpits USB Analog Axes
+* Leo Bodnar BU0836X/A
 
 ### Example Imagery
