@@ -23,6 +23,15 @@ XPCockpit enables you to connect custom hardware to X-Plane by use of a C librar
 
 > X-Plane + xpserver ---- TCP/IP ---- xpopengc --- X11 --- Glass Cockpit
 
+### Requirements
+* Linux or OSX (Tested on Ubuntu 18.04, not been tested since 2016 on OSX)
+* c/c++ compiler like gcc
+* autoconf / automake
+* one of the OpenCockpits or Leo Bodnar's Cards
+* X-Plane on Linux or OSX
+* some C programming experience (entry level)
+* some time and fun and wine and cheese
+
 ### Status
 Supported X-Plane Features:
 * all datarefs
