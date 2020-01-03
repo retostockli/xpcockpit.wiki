@@ -43,6 +43,7 @@ Supported X-Plane Features:
 * Only subscribed and changed datarefs are sent (low network overhead)
 * UDP-driven WXR data to the navigation display of xpopengc
 * Automatic re-connect after X-Plane restart or client restart
+* support for most of the EADT x737 and ZIBO Mod functions
 
 Supported Hardware
 * OpenCockpits USB Expansion Card with up to 4 master cards
