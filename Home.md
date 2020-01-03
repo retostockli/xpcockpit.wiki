@@ -19,9 +19,7 @@ XPCockpit enables you to connect custom hardware to X-Plane by use of a C librar
 
 ### Schematic
 
-> X-Plane + xpserver ---- TCP/IP ---- xpusb --- USB --- Hardware
-
-> X-Plane + xpserver ---- TCP/IP ---- xpopengc --- X11 --- Glass Cockpit
+![](https://bluemarble.ch/wordpress/wp-content/uploads/2020/01/xpcockpit_schematic-1024x791.png)
 
 ### Requirements
 * Linux or OSX (Tested on Ubuntu 18.04, not been tested since 2016 on OSX)
