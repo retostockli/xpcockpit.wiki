@@ -30,8 +30,12 @@ XPCockpit enables you to connect custom hardware to X-Plane by use of a C librar
 * some C programming experience (entry level)
 * some time and fun and wine and cheese
 
+### Wanted
+Window Developer and Home Cockpit Builder who would be willing to adapt our code to Windows!
+
 ### Status
 Supported X-Plane Features:
+* Only Mac and Linux
 * all datarefs
 * all commands
 * all native X-Plane data types
