@@ -9,6 +9,7 @@ XPCockpit enables you to connect custom hardware to X-Plane by use of a C librar
 1. xpserver: the plugin to X-Plane which handles dataref/command I/O via TCP/IP
 1. xpclient: a sample client software to show how to subscribe and use datarefs
 1. xpusb: the actual client which interacts with OpenCockpits/Leo Bodnar's Hardware
+1. xpsismo: support for sismo solutions ethernet-based cards
 1. xpopengc: the glass cockpit software client that simulates B737/A320 Gauges
 
 ### The project is aimed at the following crowd:
