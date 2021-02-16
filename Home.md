@@ -3,7 +3,7 @@
 
 ### Overview
 
-XPCockpit enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware encompasses most OpenCockpits cards and Leo Bodnar's BU0836X/A cards. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320.
+XPCockpit enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware encompasses most OpenCockpits cards and Leo Bodnar's BU0836X/A cards and also SISMO Solutions Ethernet cards. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320.
 
 ### The project consists of four components
 1. xpserver: the plugin to X-Plane which handles dataref/command I/O via TCP/IP
@@ -13,7 +13,7 @@ XPCockpit enables you to connect custom hardware to X-Plane by use of a C librar
 1. xpopengc: the glass cockpit software client that simulates B737/A320 Gauges
 
 ### The project is aimed at the following crowd:
-* X-Plane users working on Linux or OSX
+* X-Plane users working on Linux or OSX. Windows works, but needs some help from a windows programmer
 * People who want to build their own home cockpits
 * People with some programming exercise
 * Friends of good wine and cheese
@@ -24,10 +24,10 @@ XPCockpit enables you to connect custom hardware to X-Plane by use of a C librar
 
 
 ### Requirements
-* Linux or OSX (Tested on Ubuntu 18.04, not been tested since 2016 on OSX)
+* Linux or OSX (Tested on Ubuntu 18.04, not been tested since 2016 on OSX) and Windows through minGW
 * c/c++ compiler like gcc
 * autoconf / automake
-* one of the OpenCockpits or Leo Bodnar's Cards
+* one of the OpenCockpits or Leo Bodnar's Cards and SISMO Solutions Ethernet Cards
 * X-Plane on Linux or OSX
 * some C programming experience (entry level)
 * some time and fun and wine and cheese
@@ -37,7 +37,7 @@ Window Developer and Home Cockpit Builder who would be willing to adapt our code
 
 ### Status
 Supported X-Plane Features:
-* Only Mac and Linux
+* Linux, Mac and Windows
 * all datarefs
 * all commands
 * all native X-Plane data types
@@ -54,6 +54,7 @@ Supported Hardware
 * OpenCockpits USB DCMotors Plus
 * OpenCockpits USB Analog Axes
 * Leo Bodnar BU0836X/A
+* SISMO Solutions SC-MB Cards through Ethernet
 
 ### Example Imagery
 ![](https://bluemarble.ch/wordpress/wp-content/uploads/2018/07/IMG_20180406_131338.jpg)
