@@ -19,10 +19,10 @@ There are two Branches:
 * Push changes: 
 `git push origin BRANCHNAME`
 * Merge changes of branch B737 to branch master
-`git checkout master
-git pull origin master
-git merge test
-git push origin master`
+`git checkout master`
+`git pull origin master`
+`git merge test`
+`git push origin master`
 
 
 
