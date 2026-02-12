@@ -1,28 +1,28 @@
 # Github
 
-Code located on Github at [text](https://github.com/retostockli/xpcockpit)
+Code located on Github at [https://github.com/retostockli/xpcockpit](https://github.com/retostockli/xpcockpit)
 
 There are two Branches:
 1. Master: safe version for distribution
 1. B737: running and testing version in Cockpit 
 
 * Get Code: 
-`git clone [git@github.com:retostockli/xpcockpit.git](mailto:git@github.com:retostockli/xpcockpit.git)`
+`git clone git@github.com:retostockli/xpcockpit.git`
 * Pull new code: 
-* git pull origin BRANCHNAME
+`git pull origin BRANCHNAME`
 * Switch branch: 
-* git checkout BRANCHNAME
+`git checkout BRANCHNAME`
 * Check which branch you are: 
-* git branch
+`git branch`
 * Commit changes: 
-* git commit –a –m “COMMIT COMMENT”
+`git commit –a –m “COMMIT COMMENT”`
 * Push changes: 
-* git push origin BRANCHNAME
+`git push origin BRANCHNAME`
 * Merge changes of branch B737 to branch master
-git checkout master
+`git checkout master
 git pull origin master
 git merge test
-git push origin master
+git push origin master`
 
 
 
