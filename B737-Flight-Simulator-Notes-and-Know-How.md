@@ -2,10 +2,12 @@
 
 Code located on Github at [https://github.com/retostockli/xpcockpit](https://github.com/retostockli/xpcockpit)
 
-There are two Branches:
-1. Master: safe version for distribution
+### Branches:
+1. master: safe version for distribution
 1. B737: running and testing version in Cockpit 
+1. WXR: a test branch for user X trying to work on the WXR display
 
+### Commands
 * Get Code: 
 `git clone git@github.com:retostockli/xpcockpit.git`
 * Pull new code: 
@@ -25,13 +27,14 @@ There are two Branches:
 `git push origin master`
 
 
+# Displays
 
-2. How are the Screens set up
+### How are the Screens set up
 
 All screens are running at 1920x1080
 The two Electronic Flight Bag (EFB) screens are mirrored
 In NVIDIA-SETTINGS Displays need to be ordered from left to right like this:
-·	3 JNI (EFBs) on HDMI-0 (DPY-0)
-·	2 Optoma left on DP-3 (DPY-5)
-·	4 Optoma center on DP-5 (DPY-7)
-·	1 Optoma right on DP-1 (DPY-2)
+* 3 JNI (EFBs) on HDMI-0 (DPY-0)
+* 2 Optoma left on DP-3 (DPY-5)
+* 4 Optoma center on DP-5 (DPY-7)
+* 1 Optoma right on DP-1 (DPY-2)
