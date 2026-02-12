@@ -1,0 +1,37 @@
+# Github
+
+Code located on Github at [text](https://github.com/retostockli/xpcockpit)
+
+There are two Branches:
+1. Master: safe version for distribution
+1. B737: running and testing version in Cockpit 
+
+* Get Code: 
+`git clone [git@github.com:retostockli/xpcockpit.git](mailto:git@github.com:retostockli/xpcockpit.git)`
+* Pull new code: 
+* git pull origin BRANCHNAME
+* Switch branch: 
+* git checkout BRANCHNAME
+* Check which branch you are: 
+* git branch
+* Commit changes: 
+* git commit –a –m “COMMIT COMMENT”
+* Push changes: 
+* git push origin BRANCHNAME
+* Merge changes of branch B737 to branch master
+git checkout master
+git pull origin master
+git merge test
+git push origin master
+
+
+
+2. How are the Screens set up
+
+All screens are running at 1920x1080
+The two Electronic Flight Bag (EFB) screens are mirrored
+In NVIDIA-SETTINGS Displays need to be ordered from left to right like this:
+·	3 JNI (EFBs) on HDMI-0 (DPY-0)
+·	2 Optoma left on DP-3 (DPY-5)
+·	4 Optoma center on DP-5 (DPY-7)
+·	1 Optoma right on DP-1 (DPY-2)
