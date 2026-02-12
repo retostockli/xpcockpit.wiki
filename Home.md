@@ -7,7 +7,7 @@ XPCockpit enables you to connect custom hardware to X-Plane by use of a C librar
 
 My actual Boeing 737 Cockpit is documented on my [homepage](https://bluemarble.ch/wordpress/category/flight-simulation/) and you will find geeky notes [here in this Wiki as well](https://github.com/retostockli/xpcockpit/wiki/B737-Flight-Simulator-Notes-and-Know-How).
 
-### The project consists of four components
+### The project consists of many components
 1. xpserver: the plugin to X-Plane which handles dataref/command I/O via TCP/IP
 1. xpclient: a sample client software to show how to subscribe and use datarefs
 1. xpusb: the actual client which interacts with OpenCockpits
