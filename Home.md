@@ -3,14 +3,18 @@
 
 ### Overview
 
-XPCockpit enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware encompasses most OpenCockpits cards and Leo Bodnar's BU0836X/A cards and also SISMO Solutions Ethernet cards. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320.
+XPCockpit enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware encompasses most OpenCockpits cards and Leo Bodnar's BU0836X/A cards, Teensy 4.1, Raspberry Pi and also SISMO Solutions Ethernet cards. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320.
 
 ### The project consists of four components
 1. xpserver: the plugin to X-Plane which handles dataref/command I/O via TCP/IP
 1. xpclient: a sample client software to show how to subscribe and use datarefs
-1. xpusb: the actual client which interacts with OpenCockpits/Leo Bodnar's Hardware
+1. xpusb: the actual client which interacts with OpenCockpits
 1. xpsismo: support for sismo solutions ethernet-based cards
 1. xpopengc: the glass cockpit software client that simulates B737/A320 Gauges
+1. xpteensy: the teensy 4.1 client
+1. xppi: the Raspberry Pi client
+1. xpleo: the Leo Bodnar Joystick controller client
+1. warpblend: the projector warp & blend software
 
 ### The project is aimed at the following crowd:
 * X-Plane users working on Linux or OSX. Windows works, but needs some help from a windows programmer
@@ -38,6 +42,7 @@ Window Developer and Home Cockpit Builder who would be willing to adapt our code
 ### Status
 Supported X-Plane Features:
 * Linux, Mac and Windows
+* X-Plane 11 and 12
 * all datarefs
 * all commands
 * all native X-Plane data types
@@ -45,7 +50,7 @@ Supported X-Plane Features:
 * Only subscribed and changed datarefs are sent (low network overhead)
 * UDP-driven WXR data to the navigation display of xpopengc
 * Automatic re-connect after X-Plane restart or client restart
-* support for most of the EADT x737 and ZIBO Mod functions
+* support for the full ZIBO Mod (and outdated support for x737) and can be modded for any aircraft
 
 Supported Hardware
 * OpenCockpits USB Expansion Card with up to 4 master cards
@@ -55,6 +60,8 @@ Supported Hardware
 * OpenCockpits USB Analog Axes
 * Leo Bodnar BU0836X/A
 * SISMO Solutions SC-MB Cards through Ethernet
+* Teensy 4.1 microcontroller via Ethernet
+* Raspberry Pi microcomputer via Ethernet
 
 ### Example Imagery
 ![](https://bluemarble.ch/wordpress/wp-content/uploads/2018/07/IMG_20180406_131338.jpg)
