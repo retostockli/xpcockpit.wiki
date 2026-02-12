@@ -3,7 +3,7 @@
 
 ### Overview
 
-XPCockpit enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware encompasses most OpenCockpits cards and Leo Bodnar's BU0836X/A cards, Teensy 4.1, Raspberry Pi and also SISMO Solutions Ethernet cards. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320.
+XPCockpit enables you to connect custom hardware to X-Plane by use of a C library which allows to subscribe to X-Plane datarefs and commands. The currently supported hardware encompasses most OpenCockpits cards and Leo Bodnar's BU0836X/A cards, Teensy 4.1, Raspberry Pi and also SISMO Solutions Ethernet cards. The project also includes a glass cockpit software which is a further development of the OpenGC project for Boeing 737 and Airbus 320. The project also includes code to do warping and blending for multi-projector setups on curved screens.
 
 My actual Boeing 737 Cockpit is documented on my [homepage](https://bluemarble.ch/wordpress/category/flight-simulation/) and you will find geeky notes [here in this Wiki as well](https://github.com/retostockli/xpcockpit/wiki/B737-Flight-Simulator-Notes-and-Know-How).
 
