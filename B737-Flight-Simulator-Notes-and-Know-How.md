@@ -21,9 +21,13 @@ Code located on Github at [https://github.com/retostockli/xpcockpit](https://git
 * Push changes: 
 `git push origin BRANCHNAME`
 * Merge changes of branch B737 to branch master
+
 `git checkout master`
+
 `git pull origin master`
+
 `git merge B737`
+
 `git push origin master`
 
 In order to push changes to the git repo on github you have to be a collaborator of the project and deposit your ssh public key in github as well.
