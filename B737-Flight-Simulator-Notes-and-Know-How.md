@@ -43,3 +43,16 @@ In NVIDIA-SETTINGS Displays need to be ordered from left to right like this:
 * 2 Optoma left on DP-3 (DPY-5)
 * 4 Optoma center on DP-5 (DPY-7)
 * 1 Optoma right on DP-1 (DPY-2)
+
+# Operation
+
+### Keyboard Shortcuts
+
+F6: Minimize all windows, so e.g. Firefox, XPilot or a Terminal can be used
+P: Pause X-Plane (only works when in a X-Plane window)
+Ctrl-Alt-F1: Switch to Text only Linux
+Ctrl-Alt-F7: Switch to X11 again
+
+### X-Plane
+
+To utilize the EFB or point and click on instruments, activate "Full Screen Simulator" on Monitor 0 (Settings --> Graphics). Disable this again for better FPS when not using the mouse on instruments.
