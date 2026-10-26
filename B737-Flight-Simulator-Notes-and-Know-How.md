@@ -34,15 +34,31 @@ In order to push changes to the git repo on github you have to be a collaborator
 
 # Displays
 
-### How are the Screens set up
+## How are the Screens set up
 
 All screens are running at 1920x1080
 The two Electronic Flight Bag (EFB) screens are mirrored
+
+### GTX 4080
+
 In NVIDIA-SETTINGS Displays need to be ordered from left to right like this:
 * 3 JNI (EFBs) on HDMI-0 (DPY-0)
 * 2 Optoma left on DP-3 (DPY-5)
 * 4 Optoma center on DP-5 (DPY-7)
 * 1 Optoma right on DP-1 (DPY-2)
+
+### RTX 6000
+
+In NVIDIA-SETTINGS Displays need to be ordered from left to right like this:
+* 3 JNI (EFBs) on DP-0 (DPY-0)
+* 2 Optoma left on DP-5 (DPY-5)
+* 4 Optoma center on DP-3 (DPY-7)
+* 1 Optoma right on DP-1 (DPY-2)
+
+# Sound
+
+Sound Output via USB System Sound card
+MIC/Headset/Speaker via Creative Soundcard
 
 # Operation
 
