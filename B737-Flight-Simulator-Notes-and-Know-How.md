@@ -57,8 +57,8 @@ In NVIDIA-SETTINGS Displays need to be ordered from left to right like this:
 
 # Sound
 
-Sound Output via USB System Sound card
-MIC/Headset/Speaker via Creative Soundcard
+* Sound Output via USB System Sound card
+* MIC/Headset/Speaker via Creative Soundcard
 
 # Operation
 
